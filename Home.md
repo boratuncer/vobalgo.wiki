@@ -16,3 +16,7 @@ Ayrıca yuarıda belirtilen label'lara ek olarak issue tiplerinin durumunu belir
 Örneğin yeni bir algoritma için fikrimiz varsa bunun ticket'ını girip önce "**question**" label'ını atıyoruz. Bu fikir gelişip, uygulanabilir bir hale geldiğinde "**algo**" label'ını atıyoruz. Eğer uygulanabilir bir algoritma bulamazsak daha sonra tekrar incelemek için "**epic**" label'ını atıyoruz.
 
 "**algo**" label'ını almış bir issue kod içinde gerçeklendiğinde "**implemented**" label'ını atıyoruz.
+
+## Yararlı Filitreler
+
+Epic'leri listelemek için : (is:issue label:epic)
