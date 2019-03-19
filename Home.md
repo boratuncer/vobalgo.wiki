@@ -9,6 +9,10 @@ Sistemde dört tip "issue" kullanıyoruz, "algo, bug, question, task". Bunların
 
 
 Ayrıca yuarıda belirtilen label'lara ek olarak issue tiplerinin durumunu belirtmek için aşağıdaki label'lar var:
-* **implemented : ** issue tiplerinin kod içinde gerçeklendiğini belirlemek amacıyla kullanılıyor.
+* **implemented :** issue tiplerinin kod içinde gerçeklendiğini belirlemek amacıyla kullanılıyor.
 * **epic :** Kod içinde gerçeklenemeyen, daha çözüm bulamadığımız algoritmaları belirtmek amacıyla kullanılıyor.
 
+
+Örneğin yeni bir algoritma için fikrimiz varsa bunun ticket'ını girip önce "**question**" label'ını atıyoruz. Bu fikir gelişip, uygulanabilir bir hale geldiğinde "**algo**" label'ını atıyoruz. Eğer uygulanabilir bir algoritma bulamazsak daha sonra tekrar incelemek için "**epic**" label'ını atıyoruz.
+
+"algo" label'ını almış bir issue kod içinde gerçeklendiğinde "**implemented**" label'ını atıyoruz.
